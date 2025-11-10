@@ -1,0 +1,325 @@
+* {
+    box-sizing: border-box;
+}
+
+/* ayuda a que los links se deslicen suavemente en vez de saltar*/
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fbf7f4; 
+    color: #3b2e2a;          
+    line-height: 1.6;         
+}
+
+/* header */
+header {
+    background: #e8ded6; 
+    position: sticky; /* Hace que el menú se quede "pegado" arriba al hacer scroll */
+    top: 0;
+    z-index: 100; /* Asegura que el header esté por encima de otro contenido */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); 
+
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;         
+    padding: 15px 40px;         
+}
+
+/* Logo */
+.logo h1 {
+    margin: 0; 
+    font-family: 'Playfair Display', serif; 
+    font-size: 25px; 
+    color: #3b2e2a;
+    display: flex; 
+    align-items: center; 
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/*Estilos para el Logo*/
+.logo-img {
+    height: 50px; 
+    width: auto;
+    margin-right: 8px; 
+    vertical-align: middle; 
+}
+
+
+/* Navegación - Lista (Desktop) */
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; 
+    display: flex; 
+    gap: 25px; 
+}
+
+/* Enlaces del Menú (Desktop) */
+nav a {
+    text-decoration: none; 
+    color: #3b2e2a;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 8px;
+    /* La transición hace que el cambio de color del hover sea suave */
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #57311db9; 
+}
+
+nav ul li a.resaltado {
+  color: #b97a57; 
+  font-weight: 600;
+}
+
+nav ul li a.resaltado:hover {
+  color: #faead5; 
+  font-weight: 600;
+}
+
+/*ya parte de la pagina */
+.seccion {
+    height: 650px; 
+    display: flex;
+    align-items: center;       
+    justify-content: center; 
+    position: relative; 
+    overflow: hidden;   /* Evita que la imagen de fondo se salga */
+    text-align: center;
+    padding: 0 20px; 
+}
+
+.seccion::before {
+    content: ""; 
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    
+    background-image: url('imagenes/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.55);/* el filtro oscurece la imagen para que el texto blanco resalte */
+    z-index: 1; /* Se pone detrás del texto */
+}
+
+/* Texto dentro de la tarjetita de presentacion */
+.seccion-texto {
+    position: relative; 
+    z-index: 2;
+    color: #fff; 
+    max-width: 700px; 
+    background: rgba(10, 10, 10, 0.08); /* es un fondo semitransparente se ve aesthetic xD */
+    padding: 28px;
+    border-radius: 20px;
+}
+
+.seccion-texto h2 {
+    margin: 0 0 14px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px; 
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.35); 
+}
+
+.seccion-texto p {
+    margin: 0 0 20px 0;
+    font-size: 17px; 
+    color: rgba(255, 255, 255, 0.9); 
+}
+
+/* Botón para ver el menu*/
+.btn {
+    display: inline-block; 
+    background-color: #b97a57; 
+    color: white;
+    padding: 12px 22px;
+    border-radius: 999px; 
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 10px 30px rgba(153, 96, 59, 0.16);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;    /* Transición suave como taba antes */
+}
+
+.btn:hover {
+    transform: translateY(-4px); /* Se mueve 4px hacia arriba */
+    background-color: #9a5f3b;
+    box-shadow: 0 18px 36px rgba(153, 96, 59, 0.2);
+}
+
+/* la seccion de momentos extras  */
+.extra-momentos {
+    padding: 60px 20px; 
+    text-align: center;
+}
+
+.extra-momentos h2 {
+    margin: 0 0 8px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; 
+}
+
+.extra-momentos .intro {
+    margin: 10px auto 40px auto;
+    color: #7b655b; 
+    max-width: 740px;
+    font-size: 16px;
+}
+
+
+.extra-tarjetas {
+    display: flex;        
+    flex-wrap: wrap;       
+    justify-content: center; 
+    gap: 26px;             /* Espacio entre tarjetas */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tarjetita individual */
+.diseno-tarjetita {
+    width: 340px; 
+    background: #fff7f2;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(55, 40, 32, 0.08);
+    overflow: hidden; /* Asegura que la imagen no se salga del borde redondeado */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.diseno-tarjetita:hover {
+    transform: translateY(-10px); /* La tarjeta se levanta al pasar el mouse */
+    box-shadow: 0 20px 40px rgba(60, 40, 30, 0.12); 
+}
+
+.diseno-tarjetita img {
+    width: 100%;   
+    height: 190px;  
+    object-fit: cover; /* Evita que la imagen se deforme, la recorta */
+    display: block;
+}
+
+.diseno-tarjetita h3 {
+    margin: 16px 18px 6px 18px;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+}
+
+.diseno-tarjetita p {
+    margin: 0 18px 20px 18px;
+    color: #7b655b;
+    font-size: 15px;
+}
+
+/*el pie de pagina los derechos del autor XD*/
+footer {
+    background: #342519; 
+    padding: 20px 12px;
+    text-align: center;
+    color: #ede6d9; 
+    margin-top: 20px; 
+    font-size: 15px;
+}
+
+/* Menu Haburguesa*/
+
+/* Ocultamos el botón hamburguesa en pantallas grandes */
+.menu-toggle {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    user-select: none; /* Evita que el texto '☰' se pueda seleccionar */
+    z-index: 101; /* Debe estar por encima del menú desplegado */
+}
+
+/* --- Media Query: Estilos para pantallas de 820px o menos --- */
+@media (max-width: 820px) {
+
+    /* Hacemos el header un poco más pequeño */
+    header {
+        padding: 15px 25px;
+    }
+    
+    /* Mostramos el botón hamburguesa */
+    .menu-toggle {
+        display: block;
+        transition: transform 0.3s ease; /* Animación de rotación */
+    }
+
+    /* Cuando el botón tiene la clase 'active' (que se la da el JS),
+       gira para parecer una 'X' (o simplemente para indicar cambio) */
+    .menu-toggle.active {
+        transform: rotate(90deg);
+    }
+    
+    /* MENÚ */
+    
+    nav {
+        /* 1. Posicionamos el menú fuera de la vista */
+        position: absolute;
+        top: 100%; /* Justo debajo del header (100% de la altura del header) */
+        left: 0;
+        width: 100%;
+        background: #fff7f2; 
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+        /* 2. El truco: lo ocultamos con max-height: 0 */
+        max-height: 0;
+        overflow: hidden; /* Oculta el contenido que se desborda */
+        
+        /* 3. ¡LA ANIMACIÓN! */
+        /* Le decimos que cualquier cambio en 'max-height'
+           tarde 0.4 segundos con un efecto 'ease-out' */
+        transition: max-height 0.4s ease-out;
+    }
+
+    /* 4. Cuando el JS añade la clase '.open' al <nav>... */
+    nav.open {
+        /* ...le damos una altura máxima.
+           El menú crecerá de 0 a 500px, creando el deslizamiento. */
+        max-height: 500px; /* (Un valor alto, más grande que tu menú) */
+    }
+
+    /* Re-estilos de la lista para el modo móvil */
+    nav ul {
+        flex-direction: column; /* Apila los links verticalmente */
+        width: 100%;
+        gap: 0; /* Quitamos el 'gap' horizontal */
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li a {
+        display: block; /* Hacemos que el link ocupe todo el <li> */
+        width: 100%;
+        padding: 18px 0; /* Más padding para que sea fácil de tocar */
+        border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+        border-radius: 0; 
+    }
+    
+    nav a:hover {
+        color: white;
+        background-color: #57311db9;
+    }
+
+    /* Ajuste de las tarjetitas*/
+    .diseno-tarjetita {
+        width: 90%; 
+        max-width: 340px; 
+    }
+
+    .seccion-texto h2 {
+        font-size: 28px; 
+    }
+}

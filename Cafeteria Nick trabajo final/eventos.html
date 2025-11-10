@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventos | Moon Latte Nicks</title>
+  
+  <link rel="stylesheet" href="principal.css" />
+  <link rel="stylesheet" href="eventos.css" />
+  
+  <link rel="icon" type="image/png" href="imagenes/icon2.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <h1>
+            <img src="logo.jpeg" alt="Logo Moon Latte Nicks" class="logo-img">
+            Moon Latte Nicks
+        </h1>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre Nosotros</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="eventos.html" class="resaltado">Eventos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+  <main class="general-eventos">
+    <h2>Blog y Eventos</h2>
+    <p class="intro">
+      En Moon Latte Nicks compartimos más que café: compartimos momentos, ideas y creatividad.  
+      Aquí encontrarás nuestras noticias, actividades y publicaciones especiales 🌙.
+    </p>
+
+    <section class="tarjetas-blog">
+
+      <article class="tarjeta-indiviual">
+        <img src="imagenes/event1.jpg" />
+        <div class="detalles-tarjeta">
+          <h3>Noche de Lectura Bajo la Luna</h3>
+          <p class="fecha">📅 12 de noviembre, 2025</p>
+          <p>
+            Únete a nuestra velada de lectura y poesía, acompañada de lattes especiales y música suave.  
+            Trae tu libro favorito y compártelo con otros amantes de las historias.
+          </p>
+          <a href="#" class="btn-leer">Leer más</a>
+        </div>
+      </article>
+
+      <article class="tarjeta-indiviual">
+        <img src="imagenes/event2.jpg" />
+        <div class="detalles-tarjeta">
+          <h3>Café y Arte: Exposición de jóvenes artistas</h3>
+          <p class="fecha">📅 20 de noviembre, 2025</p>
+          <p>
+            Un evento especial donde el arte local se encuentra con el aroma del café.  
+            Ven a conocer ilustradores y pintores emergentes en un ambiente creativo.
+          </p>
+          <a href="#" class="btn-leer">Leer más</a>
+        </div>
+      </article>
+
+      <article class="tarjeta-indiviual">
+        <img src="imagenes/event3.jpg" />
+        <div class="detalles-tarjeta">
+          <h3>Nueva bebida: Star Caramel</h3>
+          <p class="fecha">📅 1 de diciembre, 2025</p>
+          <p>
+            Inspirada en el brillo de las estrellas, llega nuestra bebida más esperada:  
+            una mezcla de caramelo, vainilla y un toque lunar que no te querrás perder.
+          </p>
+          <a href="#" class="btn-leer">Leer más</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Moon Latte Nicks. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    toggle.addEventListener('click', () => {
+        navbar.classList.toggle('open');
+        toggle.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

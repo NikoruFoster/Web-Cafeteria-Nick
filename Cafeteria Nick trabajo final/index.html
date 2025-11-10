@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Moon Latte Nick's </title>
+    <link rel="stylesheet" href="principal.css">
+    <link rel="icon" type="image/png" href="imagenes/icon2.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+<div class="logo">
+        <h1>
+            <img src="logo.jpeg" alt="Logo Moon Latte Nicks" class="logo-img">
+            Moon Latte Nicks
+        </h1>
+    </div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html" class="resaltado">Inicio</a></li>
+                <li><a href="sobre.html">Sobre Nosotros</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+
+    <section class="seccion">
+        <div class="seccion-texto">
+            <h2>Donde el aroma del café se mezcla con la magia de la luna </h2>
+            <p>Bienvenidos a Moon Latte Nicks, un rincón para soñar, disfrutar y compartir momentos dulces bajo la luz de las estrellas.</p>
+            <a href="menu.html" class="btn">Explora nuestro menú</a>
+        </div>
+    </section>
+    
+
+    <section class="extra-momentos">
+        <h2> Momentos en Moon Latte Nicks </h2>
+        <p class="intro">
+            Aquí compartimos un poco del alma de nuestra cafetería: música, lecturas, dulces y noches bajo la luna.  
+            Cada encuentro es una historia que huele a café y suena a estrellas ☕🌙
+        </p>
+
+        <div class="extra-tarjetas">
+            
+            <article class="diseno-tarjetita">
+                <img src="imagenes/actividad1.jpg" alt="Noche de música y café">
+                <h3>Noche de Música y Café</h3>
+                <p>Ven a disfrutar de melodías suaves, jazz y buena compañía. Todos los viernes a partir de las 19:00.</p>
+            </article>
+
+            <article class="diseno-tarjetita">
+                <img src="imagenes/actii2.jpg" alt="Tarde de lectura">
+                <h3>Tardes de Lectura</h3>
+                <p>Trae tu libro favorito o descubre uno nuevo con una taza de nuestro Latte Lunar. Sábados a las 16:00.</p>
+            </article>
+
+            <article class="diseno-tarjetita">
+                <img src="imagenes/acti3.jpg" alt="Dulces artesanales">
+                <h3>Dulce Inspiración</h3>
+                <p>Postres caseros y nuevas recetas cada semana. ¡Ven a probar la tarta Estrella de Canela! </p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Moon Latte Nick's. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    toggle.addEventListener('click', () => {
+        navbar.classList.toggle('open');
+        toggle.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>

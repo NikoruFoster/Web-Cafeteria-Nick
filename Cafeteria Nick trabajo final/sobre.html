@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Nosotros | Moon Latte Nicks</title>
+  
+  <link rel="stylesheet" href="principal.css" />
+  <link rel="stylesheet" href="sobre.css" />
+  
+  <link rel="icon" type="image/png" href="imagenes/icon2.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<header>
+   <div class="logo">
+        <h1>
+            <img src="logo.jpeg" alt="Logo Moon Latte Nicks" class="logo-img">
+            Moon Latte Nicks
+        </h1>
+    </div>
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre.html" class="resaltado">Sobre Nosotros</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+  <main class="seccion-entera">
+    
+    <section class="seccion-intro">
+      <h2>Nuestra Historia</h2>
+      <p>
+        En <strong>Moon Latte Nicks</strong>, creemos que cada taza de café es una pequeña historia 
+        contada entre aromas, luces suaves y música tranquila. 
+        Nacimos del sueño de Nicole Sanchez, una amante del café, las estrellas y la luna,
+        que quiso crear un espacio donde la creatividad, la calma y el sabor se mezclan como el arte de un buen cafe y la compañia de un buen libro.
+      </p>
+    </section>
+
+    <section class="seccion-valores">
+      <h2>Nuestros Valores</h2>
+      <div class="tarjetas-valores">
+        <div class="tarjeta-individual">
+          <h3>☕ Pasión</h3>
+          <p>Seleccionamos granos únicos para ofrecerte una experiencia de sabor auténtica y cálida.</p>
+        </div>
+        <div class="tarjeta-individual">
+          <h3>🌙 Inspiración</h3>
+          <p>Cada rincón está diseñado para inspirarte, leer, crear o simplemente disfrutar del momento.</p>
+        </div>
+        <div class="tarjeta-individual">
+          <h3>💫 Comunidad</h3>
+          <p>Más que una cafetería, somos un punto de encuentro para soñar, conversar y compartir arte.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="img-cafeteria">
+      <h2>Un vistazo a nuestro mundo</h2>
+      <div class="imagenes-individuales">
+        <img src="imagenes/sobre1.jpg" />
+        <img src="imagenes/sobre2.jpg" />
+        <img src="imagenes/sobre3.jpg" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Moon Latte Nicks. Todos los derechos reservados.</p>
+  </footer>
+ 
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    toggle.addEventListener('click', () => {
+        navbar.classList.toggle('open');
+        toggle.classList.toggle('active');
+    });
+</script>
+ 
+</body>
+</html>

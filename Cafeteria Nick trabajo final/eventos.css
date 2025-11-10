@@ -1,0 +1,117 @@
+.general-eventos {
+  background-color: #fffaf7; 
+  padding: 80px 20px;
+  color: #3b2f2f;
+  text-align: center;
+}
+
+.general-eventos h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif; 
+  color: #3b2f2f;
+}
+
+.intro {
+  max-width: 900px;
+  margin: 0 auto 60px auto;
+  font-size: 17px; 
+  line-height: 1.8;
+  color: #6b5e5e;
+}
+
+/* seccion ded las tarjetitas */
+
+.tarjetas-blog {
+  display: flex;
+  flex-direction: column; /* Apila las publicaciones verticalmente */
+  gap: 40px;
+  align-items: center; /* Centra las publi en el eje horizontal */
+}
+
+/* Tarjeta de las publi*/
+.tarjeta-indiviual {
+  display: flex;
+  /* El "flex-wrap: wrap" es crucial para el responsivo
+     (permite que la imagen y el contenido se apilen) */
+  flex-wrap: wrap; 
+  max-width: 950px;
+  background: #fefcfb;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-indiviual:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-indiviual img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: cover;
+}
+
+
+.detalles-tarjeta {
+  padding: 25px;
+  flex: 1; /* Ocupa el espacio restante junto a la imagen */
+  text-align: left;
+}
+
+.detalles-tarjeta h3 {
+  font-size: 25px; 
+  color: #654b40;
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+.detalles-tarjeta .fecha {
+  color: #b97a57; 
+  font-weight: 500;
+  margin-bottom: 10px;
+  display: block; 
+}
+
+.detalles-tarjeta p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #5b4d4d;
+}
+
+/* Botón de leer mas"*/
+.btn-leer {
+  display: inline-block;
+  background-color: #b97a57; 
+  color: #fffdf9;
+  padding: 8px 15px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-leer:hover {
+  background-color: #9a5f3b; 
+}
+
+/*responsivo*/
+@media (max-width: 768px) {
+  
+  /* para que la imagen y el texto se apilen verticalmente */
+  .tarjeta-indiviual {
+    flex-direction: column;
+    max-width: 90%;
+  }
+
+  .tarjeta-indiviual img {
+    width: 100%;
+    max-width: none;
+  }
+
+  .detalles-tarjeta {
+    text-align: center;
+  }
+}

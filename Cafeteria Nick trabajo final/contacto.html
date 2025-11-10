@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Moon Latte Nicks</title>
+  
+  <link rel="stylesheet" href="principal.css" />
+  <link rel="stylesheet" href="contacto.css" />
+  
+  <link rel="icon" type="image/png" href="imagenes/icon2.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+	<script src="java-mensaje.js"></script> 
+</head>
+<body>
+<header>
+    <div class="logo">
+        <h1>
+            <img src="logo.jpeg" alt="Logo Moon Latte Nicks" class="logo-img">
+            Moon Latte Nicks
+        </h1>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre Nosotros</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contacto.html" class="resaltado">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+  
+
+  <main class="seccion-contacto">
+    <h2>Contáctanos</h2>
+    <p class="intro-contacto">
+      ¿Tienes alguna pregunta, sugerencia o quieres compartir tu experiencia?  
+      Escríbenos y te responderemos con la calidez de un buen café ☕💌
+    </p>
+
+    <div class="seccion-formulario">
+      <form class="datos-formulario" id="formulario-contacto">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit" class="btn-enviar" id="enviar-btn">Enviar mensaje</button>
+      </form>
+
+      <div class="informacion">
+        <h3>📍 Nuestra ubicación</h3>
+        <p>Calle Luna 123, Zona Café, La Paz - Bolivia</p>
+
+        <h3>📞 Teléfono</h3>
+        <p>+591 78289014</p>
+
+        <h3>🕐 Horarios</h3>
+        <p>Lunes a Domingo: 8:00 a 21:00</p>
+
+        <h3>🌐 Síguenos</h3>
+        <div class="apps">
+          <a href="#"><img src="imagenes/face.jpg" alt="Facebook"></a>
+          <a href="#"><img src="imagenes/inst.jpg" alt="Instagram"></a>
+          <a href="#"><img src="imagenes/tik.jpg" alt="TikTok"></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Moon Latte Nicks. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    toggle.addEventListener('click', () => {
+        navbar.classList.toggle('open');
+        toggle.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

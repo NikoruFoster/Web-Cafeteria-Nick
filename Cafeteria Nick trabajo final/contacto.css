@@ -1,0 +1,130 @@
+.seccion-contacto {
+  background-color: #fffaf7; 
+  padding: 80px 20px;
+  color: #3b2f2f;
+  text-align: center;
+}
+
+.seccion-contacto h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif; 
+  color: #3b2f2f;
+}
+
+.intro-contacto {
+  max-width: 850px;
+  margin: 0 auto 50px auto;
+  font-size: 17px; 
+  line-height: 1.8;
+  color: #6b5e5e;
+}
+
+/* para el formulario*/
+
+.seccion-formulario {
+  display: flex;
+  flex-wrap: wrap; /* Permite que los elementos se envuelvan en móvil */
+  justify-content: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Formulario */
+.datos-formulario {
+  background: #fefcfb;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 450px;
+  text-align: left;
+}
+
+.datos-formulario label {
+  display: block;
+  margin-bottom: 5px;
+  color: #654b40;
+  font-weight: 600;
+}
+
+.datos-formulario input,
+.datos-formulario textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #b97a57; 
+  border-radius: 10px;
+  font-size: 16px; 
+  background-color: #fffdf9;
+  box-sizing: border-box; 
+}
+
+.datos-formulario textarea {
+  height: 120px;
+  resize: none; /* Deshabilita el redimensionamiento por el usuario */
+  font-family: arial; 
+}
+
+/* Botón para enviar */
+.btn-enviar {
+  background-color: #b97a57; 
+  color: #fffdf9;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #9a5f3b; 
+}
+
+/*seccion de mas datos*/
+.informacion {
+  text-align: left;
+  max-width: 400px;
+}
+
+.informacion h3 {
+  margin-bottom: 5px;
+  color: #654b40;
+  font-family: 'Playfair Display', serif; 
+}
+
+.informacion p {
+  margin-bottom: 25px; 
+  color: #5b4d4d;
+}
+
+/* Íconos de face,tiktok e insta */
+.apps {
+    margin-top: 15px;
+}
+.apps a img {
+  width: 35px;
+  margin-right: 10px;
+  transition: transform 0.3s ease;
+}
+
+.apps a img:hover {
+  transform: scale(1.1);
+}
+
+/* responsivo */
+@media (max-width: 768px) {
+  
+  /* Apilamos el formulario y la info verticalmente */
+  .seccion-formulario {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Centramos la información adicional*/
+  .informacion {
+    text-align: center;
+  }
+}

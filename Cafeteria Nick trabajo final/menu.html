@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú | Moon Latte Nicks</title>
+  
+  <link rel="stylesheet" href="principal.css" />
+  <link rel="stylesheet" href="menu.css" />
+  
+  <link rel="icon" type="image/png" href="imagenes/icon2.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+<header>
+    <div class="logo">
+        <h1>
+            <img src="logo.jpeg" alt="Logo Moon Latte Nicks" class="logo-img">
+            Moon Latte Nicks
+        </h1>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre Nosotros</a></li>
+            <li><a href="menu.html" class="resaltado">Menú</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+  <main class="general-menu">
+    <h2>Nuestro Menú</h2>
+    <p class="menu-intro">Disfruta del equilibrio perfecto entre aroma, sabor y un toque de luna.</p>
+
+    <section class="categorias">
+      <h3>☕ Cafés</h3>
+      <div class="seccion-tarjetas">
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/coff1.jpg" />
+          <h4>Latte Clásico</h4>
+          <p>Suavidad y espuma perfecta para cualquier momento.</p>
+          <span class="precio">Bs. 18</span>
+        </div>
+
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/coff2.jpg" />
+          <h4>Mocha Lunar</h4>
+          <p>Chocolate, café y un toque celestial de crema.</p>
+          <span class="precio">Bs. 20</span>
+        </div>
+
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/acti2.jpg"/>
+          <h4>Caramel Dream</h4>
+          <p>Dulce y aromático, con un toque de vainilla y caramelo.</p>
+          <span class="precio">Bs. 22</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="categorias">
+      <h3>🍰 Postres</h3>
+      <div class="seccion-tarjetas">
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/postres1.jpg"/>
+          <h4>Cheesecake de Frutos Rojos</h4>
+          <p>Suave, cremoso y con el toque justo de dulzura.</p>
+          <span class="precio">Bs. 25</span>
+        </div>
+
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/postres2.jpg" />
+          <h4>Brownie Lunar</h4>
+          <p>Chocolate intenso con nueces y una pizca de magia.</p>
+          <span class="precio">Bs. 20</span>
+        </div>
+
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/postres3.jpg" />
+          <h4>Tiramisú de Café</h4>
+          <p>Clásico italiano con café espresso y cacao.</p>
+          <span class="precio">Bs. 23</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="categorias">
+      <h3>🌙 Especiales de la Casa</h3>
+      <div class="seccion-tarjetas">
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/espe1.jpg" />
+          <h4>Moon Latte Especial</h4>
+          <p>Una mezcla secreta inspirada en la calma de la luna.</p>
+          <span class="precio">Bs. 26</span>
+        </div>
+
+        <div class="menu-indiviual-tarjeta">
+          <img src="imagenes/espe2.jpg" />
+          <h4>Starlight Frappé</h4>
+          <p>Frío, dulce y con un brillo que enamora los sentidos.</p>
+          <span class="precio">Bs. 24</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Moon Latte Nicks. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    toggle.addEventListener('click', () => {
+        navbar.classList.toggle('open');
+        toggle.classList.toggle('active');
+    });
+</script>
+</body>
+</html>
